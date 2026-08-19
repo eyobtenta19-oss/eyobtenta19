@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>00Haven | Luxury Hotel</title>
+
+    <link rel="stylesheet" href="ht.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <script src="ht.js">
+
+    </script>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            000 <span>HAVEN</span>
+        </a>
+
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button id="themeBtn" class="icon-btn">
+                <i data-lucide="moon"></i>
+            </button>
+
+            <a href="#booking" class="gold-btn">Book Now</a>
+
+            <button class="menu-btn" id="menuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <p class="eyebrow">WELCOME TO my first website </p>
+
+        <h1>
+            Where Luxury<br>
+            Meets <span>Comfort.</span>
+        </h1>
+
+        <p class="hero-text">
+            Experience unforgettable moments in a world of elegance,
+            comfort and exceptional hospitality.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#rooms" class="gold-btn">Explore Rooms</a>
+            <a href="#about" class="outline-btn">Discover More</a>
+        </div>
+
+    </div>
+
+    <div class="scroll-down">
+        <span>Scroll to explore</span>
+        <i data-lucide="arrow-down"></i>
+    </div>
+
+</section>
+
+
+<!-- BOOKING BAR -->
+<section class="booking-wrapper" id="booking">
+
+    <div class="booking-card">
+
+        <div class="booking-title">
+            <span>BOOK YOUR STAY</span>
+            <h2>Find Your Perfect Room</h2>
+        </div>
+
+        <div class="booking-form">
+
+            <div class="input-group">
+                <label>Check In</label>
+                <div class="input-box">
+                    <i data-lucide="calendar"></i>
+                    <input type="date" id="checkIn">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Check Out</label>
+                <div class="input-box">
+                    <i data-lucide="calendar"></i>
+                    <input type="date" id="checkOut">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Guests</label>
+                <div class="input-box">
+                    <i data-lucide="users"></i>
+                    <select id="guests">
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                    </select>
+                </div>
+            </div>
+
+            <button class="search-btn" onclick="checkAvailability()">
+                Check Availability
+                <i data-lucide="arrow-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INTRO -->
+<section class="intro section">
+
+    <div class="intro-image">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85">
+    </div>
+
+    <div class="intro-content">
+
+        <p class="eyebrow dark">A WORLD OF ELEGANCE</p>
+
+        <h2>
+            Your Home Away<br>
+            From <span>Home.</span>
+        </h2>
+
+        <p>
+            my first website is a luxury destination designed for guests
+            who appreciate exceptional service, beautiful surroundings
+            and unforgettable experiences.
+        </p>
+
+        <p>
+            From our elegant rooms to our world-class facilities,
+            every detail has been carefully designed with you in mind.
+        </p>
+
+        <a href="#about" class="text-link">
+            Learn More
+            <i data-lucide="arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ROOMS -->
+<section class="rooms section" id="rooms">
+
+    <div class="section-heading">
+
+        <div>
+            <p class="eyebrow dark">OUR ACCOMMODATION</p>
+            <h2>Stay in <span>Style.</span></h2>
+        </div>
+
+        <p class="heading-description">
+            Choose from our carefully designed rooms and suites,
+            each offering comfort, elegance and beautiful views.
+        </p>
+
+    </div>
+
+
+    <div class="room-grid">
+
+        <!-- ROOM 1 -->
+        <article class="room-card">
+
+            <div class="room-image">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85">
+
+                <span class="room-tag">POPULAR</span>
+
+                <button class="heart-btn">
+                    <i data-lucide="heart"></i>
+                </button>
+            </div>
+
+            <div class="room-content">
+
+                <div class="room-top">
+                    <h3>Deluxe King Room</h3>
+
+                    <div class="rating">
+                        <i data-lucide="star"></i>
+                        4.9
+                    </div>
+                </div>
+
+                <p class="room-description">
+                    Elegant room with a king-size bed and stunning city views.
+                </p>
+
+                <div class="room-features">
+                    <span><i data-lucide="users"></i> 2 Guests</span>
+                    <span><i data-lucide="maximize"></i> 35 m²</span>
+                    <span><i data-lucide="wifi"></i> Free WiFi</span>
+                </div>
+
+                <div class="room-bottom">
+                    <div>
+                        <strong>$120</strong>
+                        <small>/ night</small>
+                    </div>
+
+                    <button class="room-btn"
+                        onclick="selectRoom('Deluxe King Room',120)">
+                        Reserve
+                    </button>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- ROOM 2 -->
+        <article class="room-card featured">
+
+            <div class="room-image">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=85">
+
+                <span class="room-tag">LUXURY</span>
+
+                <button class="heart-btn">
+                    <i data-lucide="heart"></i>
+                </button>
+            </div>
+
+            <div class="room-content">
+
+                <div class="room-top">
+                    <h3>Executive Suite</h3>
+
+                    <div class="rating">
+                        <i data-lucide="star"></i>
+                        5.0
+                    </div>
+                </div>
+
+                <p class="room-description">
+                    Spacious luxury suite with separate living area and balcony.
+                </p>
+
+                <div class="room-features">
+                    <span><i data-lucide="users"></i> 3 Guests</span>
+                    <span><i data-lucide="maximize"></i> 60 m²</span>
+                    <span><i data-lucide="wifi"></i> Free WiFi</span>
+                </div>
+
+                <div class="room-bottom">
+                    <div>
+                        <strong>$220</strong>
+                        <small>/ night</small>
+                    </div>
+
+                    <button class="room-btn"
+                        onclick="selectRoom('Executive Suite',220)">
+                        Reserve
+                    </button>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- ROOM 3 -->
+        <article class="room-card">
+
+            <div class="room-image">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=85">
+
+                <button class="heart-btn">
+                    <i data-lucide="heart"></i>
+                </button>
+            </div>
+
+            <div class="room-content">
+
+                <div class="room-top">
+                    <h3>Family Residence</h3>
+
+                    <div class="rating">
+                        <i data-lucide="star"></i>
+                        4.8
+                    </div>
+                </div>
+
+                <p class="room-description">
+                    Comfortable family room with spacious interiors and two beds.
+                </p>
+
+                <div class="room-features">
+                    <span><i data-lucide="users"></i> 5 Guests</span>
+                    <span><i data-lucide="maximize"></i> 70 m²</span>
+                    <span><i data-lucide="wifi"></i> Free WiFi</span>
+                </div>
+
+                <div class="room-bottom">
+                    <div>
+                        <strong>$180</strong>
+                        <small>/ night</small>
+                    </div>
+
+                    <button class="room-btn"
+                        onclick="selectRoom('Family Residence',180)">
+                        Reserve
+                    </button>
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="services">
+
+    <div class="section-heading centered">
+
+        <p class="eyebrow">HOTEL SERVICES</p>
+
+        <h2>Everything You <span>Need.</span></h2>
+
+        <p>
+            We provide everything you need for a relaxing
+            and unforgettable stay.
+        </p>
+
+    </div>
+
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <div class="service-icon">
+                <i data-lucide="utensils"></i>
+            </div>
+            <h3>Fine Dining</h3>
+            <p>
+                Enjoy delicious local and international cuisine
+                prepared by our expert chefs.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">
+                <i data-lucide="waves"></i>
+            </div>
+            <h3>Swimming Pool</h3>
+            <p>
+                Relax beside our beautiful pool and enjoy
+                a peaceful atmosphere.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">
+                <i data-lucide="sparkles"></i>
+            </div>
+            <h3>Spa & Wellness</h3>
+            <p>
+                Refresh your body and mind with our
+                premium spa treatments.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">
+                <i data-lucide="car"></i>
+            </div>
+            <h3>Airport Transfer</h3>
+            <p>
+                Comfortable and reliable transportation
+                to and from the airport.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+<section class="gallery section" id="gallery">
+
+    <div class="section-heading centered">
+
+        <p class="eyebrow dark">OUR GALLERY</p>
+
+        <h2>A Glimpse of <span>000 Haven.</span></h2>
+
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item large">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=85">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1601918774946-25832a4be0d6?auto=format&fit=crop&w=800&q=85">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=800&q=85">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=85">
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TESTIMONIAL -->
+<section class="testimonial">
+
+    <div class="quote-icon">
+        <i data-lucide="quote"></i>
+    </div>
+
+    <p class="eyebrow">GUEST EXPERIENCE</p>
+
+    <blockquote>
+        “An absolutely beautiful hotel with exceptional
+        service. Everything was perfect from check-in
+        to check-out.”
+    </blockquote>
+
+    <div class="guest">
+        <div class="avatar">oh</div>
+
+        <div>
+            <strong>000 heaven</strong>
+            <span>Verified Guest</span>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+
+    <div class="about-content">
+
+        <p class="eyebrow dark">ABOUT ROYAL HAVEN</p>
+
+        <h2>
+            Hospitality<br>
+            With <span>Heart.</span>
+        </h2>
+
+        <p>
+            Our mission is simple: to create a place where
+            every guest feels valued, relaxed and completely at home.
+        </p>
+
+        <div class="stats">
+
+            <div>
+                <strong>15+</strong>
+                <span>Years Experience</span>
+            </div>
+
+            <div>
+                <strong>50K+</strong>
+                <span>Happy Guests</span>
+            </div>
+
+            <div>
+                <strong>98%</strong>
+                <span>Guest Satisfaction</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1200&q=85">
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>We'd Love to<br><span>Hear From You.</span></h2>
+
+            <p>
+                Have a question or need help with your reservation?
+                Our team is always ready to help.
+            </p>
+
+            <div class="contact-detail">
+                <i data-lucide="map-pin"></i>
+                <div>
+                    <strong>Location</strong>
+                    <span>wolkite, Ethiopia</span>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <i data-lucide="phone"></i>
+                <div>
+                    <strong>Phone</strong>
+                    <span>+251 ********</span>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <i data-lucide="mail"></i>
+                <div>
+                    <strong>Email</strong>
+                    <span>hello@000haven.com</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <input type="text" id="subject"
+                   placeholder="Subject" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      rows="6"
+                      required></textarea>
+
+            <button class="gold-btn" type="submit">
+                Send Message
+                <i data-lucide="send"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-top">
+
+        <div>
+            <a class="logo">
+                000<span>HAVEN</span>
+            </a>
+
+            <p>
+                Luxury hospitality with a personal touch.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="socials">
+            <a href="#"><i data-lucide="facebook"></i></a>
+            <a href="#"><i data-lucide="instagram"></i></a>
+            <a href="#"><i data-lucide="twitter"></i></a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Royal Haven Hotel. All Rights Reserved.</p>
+        <p>Designed with ♥</p>
+    </div>
+
+</footer>
+
+
+<!-- BOOKING MODAL -->
+<div class="modal" id="bookingModal">
+
+    <div class="modal-box">
+
+        <button class="close-modal" onclick="closeModal()">
+            <i data-lucide="x"></i>
+        </button>
+
+        <p class="eyebrow dark">RESERVATION</p>
+
+        <h2>Complete Your Booking</h2>
+
+        <p id="selectedRoom" class="selected-room"></p>
+
+        <form id="reservationForm">
+
+            <input type="text"
+                   id="guestName"
+                   placeholder="Full Name"
+                   required>
+
+            <input type="email"
+                   id="guestEmail"
+                   placeholder="Email Address"
+                   required>
+
+            <div class="modal-row">
+
+                <input type="date"
+                       id="modalCheckIn"
+                       required>
+
+                <input type="date"
+                       id="modalCheckOut"
+                       required>
+
+            </div>
+
+            <div class="price-summary">
+
+                <span>Total</span>
+
+                <strong id="totalPrice">$0</strong>
+
+            </div>
+
+            <button type="submit" class="gold-btn">
+                Confirm Reservation
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
