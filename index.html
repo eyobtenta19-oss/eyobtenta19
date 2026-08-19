@@ -651,26 +651,34 @@
 
         <p id="selectedRoom" class="selected-room"></p>
 
-        <form id="reservationForm">
+        <form id="reservationForm"
+      action="https://formsubmit.co/eyobtenta19@gmail.com"
+      method="POST">
+            <input type="hidden" name="_subject" value="New Hotel Room Reservation">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://eyobtenta19-oss.github.io/eyob-first-website/">
+            <input type="hidden" name="room" id="bookingRoom">
+            <input type="hidden" name="total" id="bookingTotal">
 
             <input type="text"
-                   id="guestName"
+                   id="guestName" name="guest_name"
                    placeholder="Full Name"
                    required>
 
             <input type="email"
-                   id="guestEmail"
+                   id="guestEmail" name="guest_email"
                    placeholder="Email Address"
                    required>
 
             <div class="modal-row">
 
                 <input type="date"
-                       id="modalCheckIn"
+                       id="modalCheckIn" name="check_in"
                        required>
 
                 <input type="date"
-                       id="modalCheckOut"
+                       id="modalCheckOut" name="check_out"
                        required>
 
             </div>
@@ -694,7 +702,7 @@
 </div>
 
 
-<script src="script.js"></script>
+<script src="ht.js"></script>
 
 </body>
 </html>
